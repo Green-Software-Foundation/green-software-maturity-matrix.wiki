@@ -2,7 +2,8 @@
 
 # Attendees
 
-@gsmm-contributors
+* [GSMM mailing list](https://groups.google.com/a/greensoftware.foundation/g/maturity-matrix)
+
 
 # Agenda
 
