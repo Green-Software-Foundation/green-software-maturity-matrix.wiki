@@ -7,6 +7,7 @@
 
 # Agenda
 
+* Welcome
 * Meet & Greet
 * Project status
 * Scope, objectives & deliverables
